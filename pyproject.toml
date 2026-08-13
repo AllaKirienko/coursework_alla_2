@@ -1,0 +1,30 @@
+[project]
+name = "coursework-alla-2"
+version = "0.1.0"
+description = "Coursework project about aeroplanes API"
+authors = [
+    {name = "Alla"}
+]
+license = "n"
+requires-python = ">=3.14"
+dependencies = [
+    "requests (>=2.34.2,<3.0.0)",
+    "python-dotenv (>=1.2.2,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
+[dependency-groups]
+dev = [
+    "pytest (>=9.1.1,<10.0.0)",
+    "pytest-cov (>=7.1.0,<8.0.0)",
+    "flake8 (>=7.3.0,<8.0.0)"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
